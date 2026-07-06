@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Burger-Man — A Star-Spangled Pac-Man</title>
+<meta name="description" content="A 4th of July Pac-Man clone where a hamburger chomps stars and dodges firecrackers.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍔</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="stars" aria-hidden="true"></div>
+<header>
+  <div class="bunting" aria-hidden="true"></div>
+  <h1>🍔 BURGER-MAN 🎆</h1>
+  <p class="tagline">A Star-Spangled Chomp-'em-up — Happy 4th of July!</p>
+</header>
+<main>
+  <div class="hud">
+    <div>SCORE<br><span id="score">0</span></div>
+    <div>HI-SCORE<br><span id="high">0</span></div>
+    <div>LEVEL<br><span id="level">1</span></div>
+    <div>LIVES<br><span id="lives">🍔🍔🍔</span></div>
+  </div>
+  <div class="stage">
+    <canvas id="game" width="494" height="546"></canvas>
+    <div id="overlay">
+      <div id="msg">BURGER-MAN</div>
+      <div id="sub">Press ENTER or tap to start</div>
+    </div>
+  </div>
+  <p class="help">← ↑ ↓ → / WASD to move · swipe on mobile<br>
+  Eat every star — grab a firework to turn the tables on the firecrackers!</p>
+</main>
+<footer>Made with 🍔 &amp; 🎆 for the Fourth of July</footer>
+<script src="game.js"></script>
+</body>
+</html>
